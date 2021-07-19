@@ -39,6 +39,7 @@
 
 * Bonus: Implement more advanced search(by category, rating, e.g.)
 * Bonus: ratings 
+* Bonus: AWS API/Game Stop Location
 
 
   
