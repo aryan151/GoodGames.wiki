@@ -35,24 +35,52 @@
 
 
 ## Games
-### View Games
+### READ Games
 * As any user (logged in/out) I want to view  the 10 most recently published games
   * when I'm on `/`
     * So I can click on `/games/:gameId` to get to a particular game's page
 
-
 * As any user, I want to view any specific game
   * When I'm on the `/games/:gameId` page
-    * So I can view game details
-    * So I can add it to one of my shelves
+    * So I can view game details and reviews
+
+* As any user, I want to view all games
+  * When I'm on the `/games` page
+    * So I can view all games
 
 
 
 ## Game Shelf
-
+### CREATE (add) Games
+* As a logged in user, I was to add any specific game
+  * When I'm on the `/games/:gameId` page
+    * So I can add it to one of my shelves
+### DELETE Games
+* As a logged in user, I want to be able to remove a game from a shelf
+  * When I'm on the `/shelves/shelfId/` page
+### READ Game Shelves
+* As a logged in user, I want to view all of my game shelves
+  * When I'm on the `/users/:userId/shelves` page
+    * So I can view all games
+### CREATE Game Shelf
+* As a logged in user, I want to create a new shelf
+  * When I'm on the `/users/:userId/shelves` page
+### DELETE Game Shelf
+* As a logged in user, I want to delete one of my shelves
+  * When I'm on the `/shelves/:shelfId` page
 
 
 ## Reviews
-
-
-
+### CREATE Review
+* As a logged in user, I want to be able to submit a review for a game
+  * When I'm on the `/games/:gameId` page
+    * So I can give my flavorful opinion
+### READ Reviews
+* As a logged in user, I want to be able to view my reviews for all games
+  * When I'm on the `/users/:userId/reviews` page
+### UPDATE Review
+* As a logged in user, I want to be able to edit one of my reviews for a game
+  * When I'm on the `/reviews/:reviewId` page
+### DELETE Review
+* As a logged in user, I want to be able to delete one of my reviews a game
+  * When I'm on the `/reviews/:reviewId` page
