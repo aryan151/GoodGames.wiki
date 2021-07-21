@@ -16,19 +16,11 @@ This page displays a signup form
 This logs the user out and redirect to '/'
 * `POST /logout`
 
-
+***
 
 ## `/`
 This page displays the 10 most recently published games and other fun stuff (maybe).
 * `GET /`
-
-
-## `/users`
-This page displays all of a users shelves
-* `GET /users/:userId/shelves`
-
-
-***
 
 
 # Games
@@ -39,7 +31,7 @@ This page displays all games
 This page displays a specific game with game info and reviews
 * `GET /games/:gameId`
 
-Logged in users can submit a review for a particular game
+Logged in users can submit a review for a particular game -- DYNAMIC CONTENT -- UPDATE PAGE WITH NEW REVIEW
 * `POST /games/:gameId/reviews`
 
 
