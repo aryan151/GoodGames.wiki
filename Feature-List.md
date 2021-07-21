@@ -12,7 +12,7 @@
 
 
 # Video Games 
-* Populated from  --> https://www.igdb.com/api
+* Populated from seed data
 * All users can view all games 
 * All users can search for games by title
 
@@ -40,6 +40,7 @@
 * Bonus: Implement more advanced search(by category, rating, e.g.)
 * Bonus: ratings 
 * Bonus: AWS API/Game Stop Location
+* Bonus: Games Populated from  --> https://www.igdb.com/api
 
 
   
