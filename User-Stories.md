@@ -51,16 +51,20 @@
 
 
 ## Game Shelf
-### CREATE (add) Games
+### UPDATE (add) Games
 * As a logged in user, I was to add any specific game
   * When I'm on the `/games/:gameId` page
     * So I can add it to one of my shelves
 ### DELETE Games
 * As a logged in user, I want to be able to remove a game from a shelf
-  * When I'm on the `/shelves/shelfId/` page
+  * When I'm on the `/shelves/:shelfId/` page
 ### READ Game Shelves
 * As a logged in user, I want to view all of my game shelves
   * When I'm on the `/users/:userId/shelves` page
+    * So I can view all games
+### READ Game Shelf
+* As a logged in user, I want to view a specific shelf with it's games
+  * When I'm on the `/shelves/:shelfId` page
     * So I can view all games
 ### CREATE Game Shelf
 * As a logged in user, I want to create a new shelf
