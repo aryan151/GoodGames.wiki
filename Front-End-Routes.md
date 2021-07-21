@@ -3,7 +3,8 @@
 ### Log in page
 The page displays a log in form
 * `GET /login`
-* `POST /login`
+* `POST /user/login`
+* `POST /user/demo`
 
 ## `/signup`
 ### Sign up page
