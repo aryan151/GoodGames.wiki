@@ -32,27 +32,27 @@ This page displays all games
 This page displays a specific game with game info and reviews
 * `GET /games/:gameId`
 
-Logged in users can submit a review for a particular game -- DYNAMIC CONTENT -- UPDATE PAGE WITH NEW REVIEW
-* `POST /games/:gameId/reviews`
+Logged in users can submit a review for a particular game, review page will update dynamically
+* `POST api/games/:gameId/reviews`
 
 
 # Game Shelf
 ## `/shelves`
 
-This page displays a specific shelf for a user with it's games.
+This page displays a specific shelf for a user with its games.
 * `GET /shelves/:shelfId`
 
 This page displays all shelves for a user
 * `GET /shelves`
 
-Logged in users can add a specific game to a specific shelf -- DYNAMIC CONTENT -- BRING UP LIST OF SHELVES
-* `POST /shelves/:shelfId/games/:gameId`
+Logged in users can add a specific game to a specific shelf. List of user's current shelves will be shown dynamically.
+* `POST api/shelves`
 
 Logged in users can create a shelf
-* `POST /shelves/new`
+* `POST /shelves`
 
-Logged in users can delete a game from their shelves
-* `POST /shelves/:shelfId/games/:gameId/delete`
+Logged in users can delete a game from their shelf
+* `POST games/:gameId/delete`
 
 Logged in users can delete a shelf
 * `POST /shelves/:shelfId/delete`
