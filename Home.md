@@ -10,7 +10,7 @@ GoodGames, a Goodreads clone, is a game management solution that allows users to
 List of features needed for the minimum viable product, MVP
 
 ## [User Stories](https://github.com/aryan151/GoodGames/wiki/User-Stories)
-List of user stories for each feature and their respective acceptance criteria
+List of user stories for each feature
 
 ## [Database Schema](https://github.com/aryan151/GoodGames/wiki/Database-Schema)
 Schema of the PostgresQL database
