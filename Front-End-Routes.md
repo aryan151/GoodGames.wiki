@@ -23,6 +23,10 @@ This logs the user out and redirect to '/'
 This page displays the 10 most recently published games and other fun stuff (maybe).
 * `GET /`
 
+# About
+## `/about`
+This page displays information on the creators
+* `GET /about`
 
 # Games
 ## `/games`
