@@ -48,4 +48,4 @@
   * `userId` references `users` table
   * `gameId` references `games` table
 ## Visualization
- ![Schema Visualization](https://github.com/aryan151/GoodGames/blob/main/visualization/database-schema.png)
+ ![Schema Visualization](https://github.com/aryan151/GoodGames/blob/main/planning/visualization/database-schema.png)
