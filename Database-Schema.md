@@ -16,6 +16,7 @@
 | id          | integer   | not null, pk |
 | name        | string    | not null     |
 | description | text      | not null     |
+| imageURL    | string    | not null     |
 | created_at  | datetime  | not null     |
 | updated_at  | datetime  | not null     |
 
@@ -45,6 +46,7 @@
 | id          | integer   | not null, pk |
 | userId      | integer    | not null, fk|
 | gameId      | integer   | not null, fk |
+| rating      | integer   | not null     |
   * `userId` references `users` table
   * `gameId` references `games` table
 ## Visualization
