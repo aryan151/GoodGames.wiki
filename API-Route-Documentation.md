@@ -11,6 +11,4 @@ Logged in users can add a specific game to a specific shelf, the page will show 
 Users can submit a review on a game page and the page will update dynamically with the new review.
 * `POST /api/games/:gameId/reviews`
 
-## Dynamic Search
-Search will come up in a drop down with suggested results
-* `POST /api/games`
+
