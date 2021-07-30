@@ -19,7 +19,8 @@ This logs the user out and redirect to '/'
 
 ***
 
-## `/`
+## Root
+###`/`
 This page displays the 10 most recently published games and other fun stuff (maybe).
 * `GET /`
 
