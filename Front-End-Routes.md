@@ -1,10 +1,14 @@
-# User-facing routes
+# User-Auth routes
 ## `/login`
 ### Log in page
 The page displays a log in form
 * `GET /login`
-* `POST /user/login`
-* `POST /user/demo`
+* `POST /login`
+
+## `/demo`
+### Demo User Login
+This allows a user to login as a demo user
+* `POST /demo`
 
 ## `/signup`
 ### Sign up page
@@ -77,3 +81,10 @@ Logged in users can update a review
 
 Logged in users can delete a review
 * `POST /reviews/:reviewId/delete`
+
+
+# Search
+## `/search`
+This allows a user to search for a game and renders the results
+* `POST /search`
+
